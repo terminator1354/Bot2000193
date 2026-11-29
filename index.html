@@ -9,11 +9,15 @@
 <title>GTR-WIN</title>
 <link rel="icon" type="image/png" sizes="96x96" href="https://i.ibb.co/G30khRtL/IMG-20261124-105326-795.webp">
 <link rel="apple-touch-icon" href="https://i.ibb.co/G30khRtL/IMG-20261124-105326-795.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+* { font-family: 'Space Grotesk', Arial, Helvetica, sans-serif; }
 body{
   background:#0a0a0a;
   color:#fff;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Space Grotesk', Arial, Helvetica, sans-serif;
   margin:0;
   padding: 14px 14px 160px 14px; 
   display:flex;
@@ -108,7 +112,7 @@ body{
   text-decoration:none;
   display:flex;align-items:center;justify-content:center;
   cursor:pointer;
-  font-family:inherit;
+  font-family:'Space Grotesk', Arial, Helvetica, sans-serif;
   box-sizing: border-box;
   font-weight: bold;
 }
@@ -189,7 +193,7 @@ video.player.vert{aspect-ratio:9/14;}
   padding:10px 0;
   background:none;border:none;
   color:#777;font-size:11px;
-  cursor:pointer;font-family:inherit;
+  cursor:pointer;font-family:'Space Grotesk', Arial, Helvetica, sans-serif;
   font-weight:bold;
 }
 .tab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;margin-bottom:4px;}
@@ -218,7 +222,7 @@ video.player.vert{aspect-ratio:9/14;}
   width:100%;padding:12px;
   background:#cc0000;
   color:#fff;border:none;border-radius:4px;
-  font-size:15px;font-weight:bold;cursor:pointer;font-family:inherit;
+  font-size:15px;font-weight:bold;cursor:pointer;font-family:'Space Grotesk', Arial, Helvetica, sans-serif;
 }
 .btn:hover{background:#aa0000;}
 .btn.ghost{background:#333;border:1px solid #555;}
@@ -419,20 +423,20 @@ ru:{chooseHelp:'Выберите помощь',nerestSub:'Помощь по Nere
  siteLink:'Сайт',heroSubtitle:'Помощь по скинченджеру и приватке',tabFaq:'Помощь',tabRoot:'Рут',tabSc:'СЧ',tabDll:'Длл',tabStatus:'Статус',tabDev:'Автор',
  tut:'Туториал:',files:'Файлы:',close:'Закрыть',soon:'Скоро',ok:'Понятно',langTitle:'Язык',cancel:'Отмена',devTitle:'Разработчик:',
  rootVideoTitle:'Как получить рут-права:',scVideoTitle:'Установка и обзор:',scFile1Desc:'PC',rootFile1Desc:'Приложение для получения рут-прав',rootFile2Desc:'Менеджер рут-прав KernelSU',
- f:[['Скины не появляются','Если в СЧ применилось, но в инвентаре пусто'],['Зависание на 10-100%','Проблемы с эмулятором или защитником Windows'],['Injection failed','Не удалось подготовить чит-пейлоад'],['HWID doesn’t match','Ошибка привязки оборудования'],['Ошибка 1002','Неподдерживаемая версия эмулятора'],['Ошибка 1003','Запуск вне главного меню игры'],['Ошибка 1004','Требуется включить ADB в эмуляторе'],['Ошибка 1006','Устаревшая версия лоадера'],['Ошибка 1007','Блокировка антивирусом Windows Defender'],['Ошибка 2007','Ошибка соединения или запуска']],
- m:['<b>1. Зайдите в тренировку, выйдите из нее - и все скины успешно появятся.</b>','<b>1 способ.</b> Кастомные сборки BlueStacks/MSI не подходят. Скачайте версию из ошибки 1002.<br><br><b>2 способ.</b> Очистите папку <code>%TEMP%</code> (Win + R) и добавьте лоадер в исключения антивируса.','<b>Способ 1.</b> Очистите временные файлы через <code>%TEMP%</code> и перезапустите лоадер.<br><br><b>Способ 2.</b> Переустановите поддерживаемую версию эмулятора.','Зайдите в официальный бот проекта, найдите кнопку сброса HWID или напишите в закрепленном топике ключей.','Скачайте '+L1002+'Bluestacks 5</a> или '+L1002b+' со старой поддержкой ADB.','Данная ошибка происходит потому что вы запускаете платку/сч не в главном меню игры.','Включите ADB в настройках эмулятора:<br><b>Настройки ➜ Дополнительно ➜ ADB</b>','У вас установлена старая версия лоадера. Скачайте свежую версию из телеграм-канала или на сайте.','Нужно временно отключить Защиту в реальном времени в Параметрах безопасности Windows.','<b>Способ 1.</b> Перезапустите лоадер от имени администратора и проверьте интернет.<br><br><b>Способ 2.</b> Проверьте статус сервисов во вкладке Статус.']},
+ f:[['Скины не появляются','Если в СЧ применилось, но в инвентаре пусто'],['Зависание на 10-100%','Проблемы с эмулятором или защитником Windows'],['Injection failed','Не удалось подготовить чит-пейлоад'],['HWID doesn\'t match','Ошибка привязки оборудования'],['Ошибка 1002','Неподдерживаемая версия эмулятора'],['Ошибка 1003','Запуск вне главного меню игры'],['Ошибка 1004','Требуется включить ADB в эмуляторе'],['Ошибка 1006','Устаревшая версия лоадера'],['Ошибка 1007','Блокировка антивирусом Windows Defender'],['Ошибка 2007','Ошибка соединения или запуска']],
+ m:['<b>1. Зайдите в тренировку, выйдите из нее - и все скины успешно появятся.</b>','<b>1 способ.</b> Кастомные сборки BlueStacks/MSI не подходят. Скачайте версию из ошибки 1002.<br><br><b>2 способ.</b> Очистите папку <code>%TEMP%</code> (Win + R) и добавьте лоадер в исключения антивируса.','<b>Способ 1.</b> Очистите временные файлы через <code>%TEMP%</code> и перезапустите лоадер.<br><br><b>Способ 2.</b> Переустановите поддерживаемую версию эмулятора.','Зайдите в официальный бот проекта, найдите кнопку сброса HWID или напишите в закрепленном топике ключей.','Скачайте <b>MSI App Player</b> — он поддерживает все необходимые функции для работы лоадера.','Данная ошибка происходит потому что вы запускаете платку/сч не в главном меню игры.','Включите ADB в настройках эмулятора:<br><b>Настройки ➜ Дополнительно ➜ ADB</b>','У вас установлена старая версия лоадера. Скачайте свежую версию из телеграм-кананала или на сайте.','Нужно временно отключить Защиту в реальном времени в Параметрах безопасности Windows.','<b>Способ 1.</b> Перезапустите лоадер от имени администратора и проверьте интернет.<br><br><b>Способ 2.</b> Проверьте статус сервисов во вкладке Статус.']},
 en:{chooseHelp:'Choose Help',nerestSub:'Help for NerestPC',waiting:'Waiting...',backBtn:'Back',working:'Working',
  siteLink:'Site',heroSubtitle:'Help with Skinchanger and Private',tabFaq:'Help',tabRoot:'Root',tabSc:'SC',tabDll:'DLL',tabStatus:'Status',tabDev:'Author',
  tut:'Tutorial:',files:'Files:',close:'Close',soon:'Soon',ok:'Got it',langTitle:'Language',cancel:'Cancel',devTitle:'Developer:',
  rootVideoTitle:'How to get root access:',scVideoTitle:'Installation and review:',scFile1Desc:'PC',rootFile1Desc:'App for getting root access',rootFile2Desc:'KernelSU root manager',
- f:[['Skins not appearing','If applied in SC but inventory is empty'],['Stuck at 10-100%','Emulator or Windows Defender issues'],['Injection failed','Failed to prepare the cheat payload'],['HWID doesn’t match','Hardware binding error'],['Error 1002','Unsupported emulator version'],['Error 1003','Launch outside the game main menu'],['Error 1004','ADB must be enabled in the emulator'],['Error 1006','Outdated loader version'],['Error 1007','Blocked by Windows Defender'],['Error 2007','Connection or launch error']],
- m:['<b>1. Enter training, then exit - all skins will appear successfully.</b>','<b>Method 1.</b> Custom BlueStacks/MSI builds are not supported. Download the version from error 1002.<br><br><b>Method 2.</b> Clear the <code>%TEMP%</code> folder (Win + R) and add the loader to your antivirus exclusions.','<b>Method 1.</b> Clear temp files via <code>%TEMP%</code> and restart the loader.<br><br><b>Method 2.</b> Reinstall a supported emulator version.','Go to the official project bot, find the HWID reset button, or write in the pinned keys topic.','Download '+L1002+'BlueStacks 5</a> or '+L1002b+' with legacy ADB support.','This error occurs because you are launching the cheat/SC outside the game main menu.','Enable ADB in emulator settings:<br><b>Settings ➜ Advanced ➜ ADB</b>','You have an outdated loader version. Download the latest version from the Telegram channel or website.','You need to temporarily disable Real-time Protection in Windows Security settings.','<b>Method 1.</b> Restart the loader as administrator and check your internet.<br><br><b>Method 2.</b> Check service status in the Status tab.']},
+ f:[['Skins not appearing','If applied in SC but inventory is empty'],['Stuck at 10-100%','Emulator or Windows Defender issues'],['Injection failed','Failed to prepare the cheat payload'],['HWID doesn\'t match','Hardware binding error'],['Error 1002','Unsupported emulator version'],['Error 1003','Launch outside the game main menu'],['Error 1004','ADB must be enabled in the emulator'],['Error 1006','Outdated loader version'],['Error 1007','Blocked by Windows Defender'],['Error 2007','Connection or launch error']],
+ m:['<b>1. Enter training, then exit - all skins will appear successfully.</b>','<b>Method 1.</b> Custom BlueStacks/MSI builds are not supported. Download the version from error 1002.<br><br><b>Method 2.</b> Clear the <code>%TEMP%</code> folder (Win + R) and add the loader to your antivirus exclusions.','<b>Method 1.</b> Clear temp files via <code>%TEMP%</code> and restart the loader.<br><br><b>Method 2.</b> Reinstall a supported emulator version.','Go to the official project bot, find the HWID reset button, or write in the pinned keys topic.','Download <b>MSI App Player</b> — it supports all required features for the loader to work.','This error occurs because you are launching the cheat/SC outside the game main menu.','Enable ADB in emulator settings:<br><b>Settings ➜ Advanced ➜ ADB</b>','You have an outdated loader version. Download the latest version from the Telegram channel or website.','You need to temporarily disable Real-time Protection in Windows Security settings.','<b>Method 1.</b> Restart the loader as administrator and check your internet.<br><br><b>Method 2.</b> Check service status in the Status tab.']},
 ua:{chooseHelp:'Оберіть допомогу',nerestSub:'Допомога по NerestPC',waiting:'Очікування...',backBtn:'Назад',working:'Працює',
  siteLink:'Сайт',heroSubtitle:'Допомога зі скінченджером і приваткою',tabFaq:'Допомога',tabRoot:'Рут',tabSc:'СЧ',tabDll:'Длл',tabStatus:'Статус',tabDev:'Автор',
  tut:'Туторіал:',files:'Файли:',close:'Закрити',soon:'Скоро',ok:'Зрозуміло',langTitle:'Мова',cancel:'Скасувати',devTitle:'Розробник:',
  rootVideoTitle:'Як отримати рут-права:',scVideoTitle:'Встановлення та огляд:',scFile1Desc:'PC',rootFile1Desc:'Додаток для отримання рут-права',rootFile2Desc:'Менеджер рут-прав KernelSU',
- f:[['Скіни не з\'являються','Якщо в СЧ застосувалося, але в інвентарі порожньо'],['Зависання на 10-100%','Проблеми з емулятором або захисником Windows'],['Injection failed','Не вдалося підготувати чит-пейлоад'],['HWID doesn’t match','Помилка прив\'язки обладнання'],['Помилка 1002','Непідтримувана версія емулятора'],['Помилка 1003','Запуск поза головним меню гри'],['Помилка 1004','Потрібно увімкнути ADB в емуляторі'],['Помилка 1006','Застаріла версія лоадера'],['Помилка 1007','Блокування антивірусом Windows Defender'],['Помилка 2007','Помилка з\'єднання або запуску']],
- m:['<b>1. Зайдіть у тренування, вийдіть з нього - і всі скіни успішно з\'являться.</b>','<b>1 спосіб.</b> Кастомні збірки BlueStacks/MSI не підходять. Завантажте версію з помилки 1002.<br><br><b>2 спосіб.</b> Очистіть папку <code>%TEMP%</code> (Win + R) і додайте лоадер у виключення антивірусу.','<b>Спосіб 1.</b> Очистіть тимчасові файли через <code>%TEMP%</code> і перезапустіть лоадер.<br><br><b>Спосіб 2.</b> Перевстановіть підтримувану версію емулятора.','Зайдіть в офіційний бот проєкту, знайдіть кнопку скидання HWID або напишіть у закріпленому топіку ключів.','Завантажте '+L1002+'Bluestacks 5</a> або '+L1002b+' зі старою підтримкою ADB.','Ця помилка виникає, тому що ви запускаєте платку/СЧ не в головному меню гри.','Увімкніть ADB в налаштуваннях емулятора:<br><b>Налаштування ➜ Додатково ➜ ADB</b>','У вас встановлена стара версія лоадера. Завантажте свіжу версію з телеграм-каналу або на сайті.','Потрібно тимчасово вимкнути Захист у реальному часі в Параметрах безпеки Windows.','<b>Спосіб 1.</b> Перезапустіть лоадер від імені адміністратора та перевірте інтернет.<br><br><b>Спосіб 2.</b> Перевірте статус сервісів у вкладці Статус.']}
+ f:[['Скіни не з\'являються','Якщо в СЧ застосувалося, але в інвентарі порожньо'],['Зависання на 10-100%','Проблеми з емулятором або захисником Windows'],['Injection failed','Не вдалося підготувати чит-пейлоад'],['HWID doesn\'t match','Помилка прив\'язки обладнання'],['Помилка 1002','Непідтримувана версія емулятора'],['Помилка 1003','Запуск поза головним меню гри'],['Помилка 1004','Потрібно увімкнути ADB в емуляторі'],['Помилка 1006','Застаріла версія лоадера'],['Помилка 1007','Блокування антивірусом Windows Defender'],['Помилка 2007','Помилка з\'єднання або запуску']],
+ m:['<b>1. Зайдіть у тренування, вийдіть з нього - і всі скіни успішно з\'являться.</b>','<b>1 спосіб.</b> Кастомні збірки BlueStacks/MSI не підходять. Завантажте версію з помилки 1002.<br><br><b>2 спосіб.</b> Очистіть папку <code>%TEMP%</code> (Win + R) і додайте лоадер у виключення антивірусу.','<b>Спосіб 1.</b> Очистіть тимчасові файли через <code>%TEMP%</code> і перезапустіть лоадер.<br><br><b>Спосіб 2.</b> Перевстановіть підтримувану версію емулятора.','Зайдіть в офіційний бот проєкту, знайдіть кнопку скидання HWID або напишіть у закріпленому топіку ключів.','Завантажте <b>MSI App Player</b> — він підтримує всі необхідні функції для роботи лоадера.','Ця помилка виникає, тому що ви запускаєте платку/СЧ не в головному меню гри.','Увімкніть ADB в налаштуваннях емулятора:<br><b>Налаштування ➜ Додатково ➜ ADB</b>','У вас встановлена стара версія лоадера. Завантажте свіжу версію з телеграм-каналу або на сайті.','Потрібно тимчасово вимкнути Захист у реальному часі в Параметрах безпеки Windows.','<b>Спосіб 1.</b> Перезапустіть лоадер від імені адміністратора та перевірте інтернет.<br><br><b>Спосіб 2.</b> Перевірте статус сервісів у вкладці Статус.']}
 };
 
 const ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
